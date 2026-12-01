@@ -1,0 +1,23 @@
+# ---------- Virtual environments ----------
+venv/
+.venv/
+
+# ---------- Python cache files ----------
+__pycache__/
+*.pyc
+
+# ---------- macOS / Windows system files ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Environment files and Streamlit secrets (never commit these) ----------
+.env
+.streamlit/secrets.toml
+
+# ---------- Editor and notebook leftovers ----------
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# NOTE: the data/ folder and data/retail_sales_cleaned.csv are intentionally NOT
+# ignored. The dataset must be in the GitHub repository for the deployed app to run.
